@@ -88,7 +88,7 @@ svg {
   color: var(--color-text);
 }
 
-body > img.cover-image {
+.container > .cover-image {
   width: 100%;
   height: auto;
   margin: 0;
