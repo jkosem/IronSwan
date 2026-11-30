@@ -42,7 +42,7 @@ Open `css/theme.css` and leave one import active. Choose Iron Swan (the default)
 
 To customize Starter Theme, open `css/starter-theme.css`. Its first line picks the original theme to build on. The next two settings choose the reading typeface and primary accent. Try a font already on your device. Scroll down a chapter to see the accent in the progress bar. Pick a color you can also read against the background. The reading sizes come from the template.
 
-For the cover, replace `images/cover-image.jpg` with your JPEG. The supplied image is 320 by 519 pixels. Use the same proportions, or update the width and height in `index.html` for a different shape. Your cover follows the book across themes. Existing custom theme files can still be selected in `css/theme.css`.
+For the cover, replace `images/cover-image.jpg` with your JPEG. The whole cover fills the screen width on phones and desktops, with its proportions preserved. A portrait cover can take several screens to scroll past on desktop. For a shallower cover, use landscape artwork. The supplied JPEG is 320 by 519 pixels. For a sharper desktop cover, use a larger image and set its pixel width and height in `index.html`. Your cover follows the book across themes. Existing custom theme files can still be selected in `css/theme.css`.
 
 ## Versions
 

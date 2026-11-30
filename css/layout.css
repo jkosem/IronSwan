@@ -89,13 +89,11 @@ svg {
 }
 
 .cover-image {
-  max-width: min(320px, 80vw);
-  max-height: 52vh;
-  width: auto;
+  width: 100%;
   height: auto;
-  margin: 0 auto 1.5rem auto;
-  display: block;
-  object-fit: contain;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
 }
 
 .cover h1 {
