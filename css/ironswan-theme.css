@@ -424,18 +424,8 @@ img,
   box-shadow: 0 0 15px rgba(63, 29, 115, 0.3);
 }
 
-.cover-image,
-:is([data-theme="ironswan"], [data-theme="iron-swan"]) .cover-image {
-  border-radius: 0px;
-  border: 1px solid var(--is-border-bright);
-  box-shadow: 0 0 15px rgba(139, 44, 245, 0.3);
+.cover-image {
   filter: contrast(1.1);
-  max-width: min(320px, 80vw);
-  max-height: 52vh;
-  width: auto;
-  height: auto;
-  margin: 0 auto 1.5rem auto;
-  object-fit: contain;
 }
 
 /* Footer: cosmic divider and muted mono text */
