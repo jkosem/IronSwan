@@ -46,7 +46,7 @@ For the cover, replace `images/cover-image.jpg` with your JPEG. The supplied ima
 
 ## Versions
 
-The original working template was called v1 (historical v1.0). The November work landed in [PR #4](https://github.com/jkosem/IronSwan/pull/4). That’s v1.1 - a reliable web book. Its owner checklist is complete and the release tag is pending. Version numbers track user outcomes, not individual technical changes. Check the [changelog](CHANGELOG.md) for release status and the [roadmap](ROADMAP.md) for future versions.
+[Iron Swan v1.5](https://github.com/jkosem/IronSwan/releases/tag/v1.5) is the current published version. It includes chapter setup in `book.txt`, paragraph-level Continue reading, both themes and the publishing guide. See the [changelog](CHANGELOG.md) for earlier milestones and [GitHub Releases](https://github.com/jkosem/IronSwan/releases) for published downloads.
 
 ## Security and Markdown support
 
@@ -66,9 +66,9 @@ Run the Node regression and performance budget tests with `node --test tests/*.t
 
 ## Roadmap and development
 
-See the [user-centred product roadmap](ROADMAP.md) for the release sequence, design principles and acceptance criteria. Each release improves creating, designing, reading or publishing a book. AI handles implementation and technical tests; the owner reviews a browser preview using change-specific GitHub checkboxes in the PR. Release only after explicit owner approval and required passing checks.
+See the [user-centred product roadmap](https://github.com/jkosem/IronSwan/blob/main/ROADMAP.md) for the release sequence, design principles and acceptance criteria. Each release improves creating, designing, reading or publishing a book. AI handles implementation and technical tests; the owner reviews a browser preview using change-specific GitHub checkboxes in the PR. Release only after explicit owner approval and required passing checks.
 
-The [project memory](IronSwan-Project-Memory.md) records standing constraints, decisions and technical history. The [changelog](CHANGELOG.md) records what changed and why.
+The [project memory](https://github.com/jkosem/IronSwan/blob/main/IronSwan-Project-Memory.md) records standing constraints, decisions and technical history. The [changelog](CHANGELOG.md) records what changed and why.
 
 ## “Development” history
 
