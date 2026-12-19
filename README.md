@@ -42,11 +42,11 @@ Open `css/theme.css` and leave one import active. Choose Iron Swan (the default)
 
 To customize Starter Theme, open `css/starter-theme.css`. Its first line picks the original theme to build on. The next two settings choose the reading typeface and primary accent. Try a font already on your device. Scroll down a chapter to see the accent in the progress bar. Pick a color you can also read against the background. The reading sizes come from the template.
 
-For the cover, replace `images/cover-image.jpg` with your JPEG. The artwork fills the centered reading column and keeps its proportions. For a sharp cover, export a JPEG around 1200 pixels wide at whatever height suits the design. Replace the supplied 320 by 519 pixel image and set the width and height in `index.html` to match your JPEG. Your cover follows the book across themes. Existing custom theme files can still be selected in `css/theme.css`.
+Replace `images/cover-image.webp` with your own WebP using the same filename. The supplied cover is 1200 x 1500 pixels (4:5). At that size, you’re done. The cover fills the centered reading column in both themes and keeps its proportions. Other shapes work too. Set the image `width` and `height` in `index.html` to match your artwork. For a JPEG or PNG, also change the image `src` to match the new filename.
 
 ## Versions
 
-The original working template was called v1 (historical v1.0). The November work landed in [PR #4](https://github.com/jkosem/IronSwan/pull/4). That’s v1.1 - a reliable web book. Its owner checklist is complete and the release tag is pending. Version numbers track user outcomes, not individual technical changes. Check the [changelog](CHANGELOG.md) for release status and the [roadmap](ROADMAP.md) for future versions.
+[Iron Swan v1.5](https://github.com/jkosem/IronSwan/releases/tag/v1.5) is the current published version. It includes chapter setup in `book.txt`, paragraph-level Continue reading, both themes and the publishing guide. See the [changelog](CHANGELOG.md) for earlier milestones and [GitHub Releases](https://github.com/jkosem/IronSwan/releases) for published downloads.
 
 ## Security and Markdown support
 
@@ -66,9 +66,9 @@ Run the Node regression and performance budget tests with `node --test tests/*.t
 
 ## Roadmap and development
 
-See the [user-centred product roadmap](ROADMAP.md) for the release sequence, design principles and acceptance criteria. Each release improves creating, designing, reading or publishing a book. AI handles implementation and technical tests; the owner reviews a browser preview using change-specific GitHub checkboxes in the PR. Release only after explicit owner approval and required passing checks.
+See the [user-centred product roadmap](https://github.com/jkosem/IronSwan/blob/main/ROADMAP.md) for the release sequence, design principles and acceptance criteria. Each release improves creating, designing, reading or publishing a book. AI handles implementation and technical tests; the owner reviews a browser preview using change-specific GitHub checkboxes in the PR. Release only after explicit owner approval and required passing checks.
 
-The [project memory](IronSwan-Project-Memory.md) records standing constraints, decisions and technical history. The [changelog](CHANGELOG.md) records what changed and why.
+The [project memory](https://github.com/jkosem/IronSwan/blob/main/IronSwan-Project-Memory.md) records standing constraints, decisions and technical history. The [changelog](CHANGELOG.md) records what changed and why.
 
 ## “Development” history
 
