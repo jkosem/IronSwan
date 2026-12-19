@@ -1,6 +1,6 @@
 # IronSwan - changelog
 
-The original v1.0, v1.1 and v1.2 milestones are identified by commit below. [GitHub Releases](https://github.com/jkosem/IronSwan/releases) lists published downloads. See [Tags](https://github.com/jkosem/IronSwan/tags) for version references. The [roadmap](https://github.com/jkosem/IronSwan/blob/main/ROADMAP.md) describes future work. A merged PR is not automatically a published release.
+On 19 December 2026 we published retrospective releases for [v1.0](https://github.com/jkosem/IronSwan/releases/tag/v1.0), [v1.1](https://github.com/jkosem/IronSwan/releases/tag/v1.1) and [v1.2](https://github.com/jkosem/IronSwan/releases/tag/v1.2) at their original commits. The dates below refer to the original milestones. [GitHub Releases](https://github.com/jkosem/IronSwan/releases) lists published downloads. See [Tags](https://github.com/jkosem/IronSwan/tags) for version references. The [roadmap](https://github.com/jkosem/IronSwan/blob/main/ROADMAP.md) describes future work. A merged PR is not automatically a published release.
 
 ## v1.5 · A book anyone can publish
 
