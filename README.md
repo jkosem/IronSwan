@@ -18,11 +18,12 @@ The download already contains five numbered chapters. Start with chapter one and
 
 1. Open `markdown/chapter-01.md` and replace the sample text with your own. Start with your first paragraph. Iron Swan adds the chapter heading for you.
 2. Open `book.txt` and replace the title, author and copyright with yours. Find `chapter-01.md | Introduction` and change **Introduction** to your chapter title. Keep the filename on the left.
-3. Find `chapter-01.html` beside `index.html`. This is the page for `markdown/chapter-01.md`. The matching number tells it which chapter to open. The first five pairs are already set up.
+3. Repeat with `markdown/chapter-02.md` and the next line in `book.txt`. The contents follows the order of those lines. Remove any sample chapters you don’t use, including their Markdown files.
 
-Repeat with `chapter-02.html` and `markdown/chapter-02.md` for chapter two, and so on. The contents follows the order of the lines in `book.txt`.
+Every chapter opens through the same `chapter.html` page. Leave that file beside `index.html`. You can leave the five numbered HTML pages alone. They keep older links working, so `chapter-01.html` still opens `markdown/chapter-01.md`.
 
-- **Add chapter six.** Save your text as `markdown/chapter-06.md`. In `book.txt`, add `chapter-06.md | Your chapter title` and use your own title. To give it the same kind of numbered web address as the first five chapters, duplicate the supplied `chapter.html` beside `index.html` and name the copy `chapter-06.html`. The contents also opens the chapter through the shared `chapter.html` page.
+- **Add chapter six.** Save your text as `markdown/chapter-06.md` and add `chapter-06.md | Your chapter title` to `book.txt`. That’s it. The contents links to `chapter.html?chapter=06` automatically. You don’t need to create another HTML file.
+- **Add an image.** Put `map.webp` in the `images` folder. In your Markdown, write `![Map of the valley](images/map.webp)` where the image should appear. Use your own filename and a description of the image.
 - **Rename a chapter.** Change the words after the bar. Keep the filename so bookmarks still work.
 - **Move a chapter.** Move its line. The contents numbers and Previous/Next links follow along.
 - **Remove a chapter.** Remove its line. If you want the text taken off the web too, remove the Markdown file from your host.
@@ -46,7 +47,7 @@ Replace `images/cover-image.webp` with your own WebP using the same filename. Th
 
 ## Versions
 
-[Iron Swan v1.5](https://github.com/jkosem/IronSwan/releases/tag/v1.5) is the current published version. It includes chapter setup in `book.txt`, paragraph-level Continue reading, both themes and the publishing guide. See the [changelog](CHANGELOG.md) for earlier milestones and [GitHub Releases](https://github.com/jkosem/IronSwan/releases) for published downloads.
+[Iron Swan v1.5.1](https://github.com/jkosem/IronSwan/releases/tag/v1.5.1) includes the full-width cover in the reading column and updated instructions for chapters and images. See the [changelog](CHANGELOG.md) for earlier milestones and [GitHub Releases](https://github.com/jkosem/IronSwan/releases) for published downloads.
 
 ## Security and Markdown support
 
