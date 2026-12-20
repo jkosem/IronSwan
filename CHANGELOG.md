@@ -2,6 +2,12 @@
 
 On 19 December 2026 we published retrospective releases for [v1.0](https://github.com/jkosem/IronSwan/releases/tag/v1.0), [v1.1](https://github.com/jkosem/IronSwan/releases/tag/v1.1) and [v1.2](https://github.com/jkosem/IronSwan/releases/tag/v1.2) at their original commits. The dates below refer to the original milestones. [GitHub Releases](https://github.com/jkosem/IronSwan/releases) lists published downloads. See [Tags](https://github.com/jkosem/IronSwan/tags) for version references. The [roadmap](https://github.com/jkosem/IronSwan/blob/main/ROADMAP.md) describes future work. A merged PR is not automatically a published release.
 
+## v1.5.1 - A cover that fits the reading column
+
+The new 1200 x 1500 WebP cover fills the centred reading column in both themes and keeps its proportions. The Iron Swan theme displays the original colours without a contrast filter ([PR #18](https://github.com/jkosem/IronSwan/pull/18)).
+
+The author guide now shows how to add chapters with Markdown and `book.txt` alone ([#15](https://github.com/jkosem/IronSwan/issues/15)) and how to put images in chapter text ([#7](https://github.com/jkosem/IronSwan/issues/7)). Existing numbered links still work.
+
 ## v1.5 · A book anyone can publish
 
 Authors can download Iron Swan, edit the supplied numbered chapters, publish the book folder on their own web host and correct a paragraph at the same chapter address. The download omits the project memory and roadmap. The owner tested publishing and updating the book in [PR #14](https://github.com/jkosem/IronSwan/pull/14) and checked the ZIP in [PR #16](https://github.com/jkosem/IronSwan/pull/16). Published on 28 November 2026 at `c52d945`. See the [v1.5 release](https://github.com/jkosem/IronSwan/releases/tag/v1.5).
