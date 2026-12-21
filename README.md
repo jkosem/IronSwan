@@ -1,6 +1,6 @@
 # Iron Swan
 
-![IronSwan](https://github.com/user-attachments/assets/308f8a64-4f34-4af9-bae5-a385dbb2a158)
+<img src="images/cover-image.webp" width="360" alt="Iron Swan cover featuring a metal swan on an anvil">
 
 ## About
 
