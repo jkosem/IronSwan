@@ -78,7 +78,9 @@ The approved v1.3 scope is paragraph-level return through Continue reading. The 
 
 For v1.5, the author guide uses the numbered chapters already in the download and describes uploading the book to the author's chosen web host. Keep public publishing instructions independent of any hosting provider. The owner completed the publishing and correction checks in [PR #14](https://github.com/jkosem/IronSwan/pull/14) and verified the download in [PR #16](https://github.com/jkosem/IronSwan/pull/16). Keep this memory and ROADMAP.md in the repository and exclude both from book ZIPs. The [v1.5 release](https://github.com/jkosem/IronSwan/releases/tag/v1.5) was published on 28 November 2026.
 
-For v1.5.1, the owner accepted the centred column cover in [PR #18](https://github.com/jkosem/IronSwan/pull/18). Use `images/cover-image.webp` (1200 x 1500). For new books, teach the shared reader first. Adding a Markdown file and its entry in `book.txt` is sufficient. Retain numbered pages for existing links. The superseded project memory draft remains available in [PR #5](https://github.com/jkosem/IronSwan/pull/5).
+For v1.5.1, the owner accepted the centred column cover in [PR #18](https://github.com/jkosem/IronSwan/pull/18). The v1.5.1 ZIP shipped with `images/cover-image.webp` (1200 x 1500). For new books, teach the shared reader first. Adding a Markdown file and its entry in `book.txt` is sufficient. Retain numbered pages for existing links. The superseded project memory draft remains available in [PR #5](https://github.com/jkosem/IronSwan/pull/5).
+
+After v1.5.1, the template tries lowercase `images/cover-image` filenames in WebP, JPG, JPEG and PNG order. Keep one cover in the folder. Both themes share the same loader and show the title and byline alone if no cover loads.
 
 ## 7. Operating instruction for future Iron Swan project chats
 

@@ -43,7 +43,21 @@ Open `css/theme.css` and leave one import active. Choose Iron Swan (the default)
 
 To customize Starter Theme, open `css/starter-theme.css`. Its first line picks the original theme to build on. The next two settings choose the reading typeface and primary accent. Try a font already on your device. Scroll down a chapter to see the accent in the progress bar. Pick a color you can also read against the background. The reading sizes come from the template.
 
-Replace `images/cover-image.webp` with your own WebP using the same filename. The supplied cover is 1200 x 1500 pixels (4:5). At that size, you’re done. The cover fills the centered reading column in both themes and keeps its proportions. Other shapes work too. Set the image `width` and `height` in `index.html` to match your artwork. For a JPEG or PNG, also change the image `src` to match the new filename.
+### Add your cover
+
+Remove the supplied `images/cover-image.webp`. Put one cover in `images/` using the lowercase filename that matches its format.
+
+| Format | Filename |
+| --- | --- |
+| WebP | `cover-image.webp` |
+| JPEG | `cover-image.jpg` or `cover-image.jpeg` |
+| PNG | `cover-image.png` |
+
+A 1200 x 1500 pixel cover (4:5) is a good starting point. Both themes fill the reading column and keep the artwork’s proportions. No HTML edits are needed.
+
+When changing formats, remove the old cover. Iron Swan uses the first image it can load in the order shown above, trying `.jpg` before `.jpeg`. If you leave the cover out, the page starts with the title and byline.
+
+This automatic selection is in the [main ZIP](https://github.com/jkosem/IronSwan/archive/refs/heads/main.zip). If you’re using the original v1.5.1 download, replace the supplied WebP with another WebP or edit the image path in `index.html`.
 
 ## Versions
 
