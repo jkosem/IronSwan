@@ -57,11 +57,11 @@ A 1200 x 1500 pixel cover (4:5) is a good starting point. Both themes fill the r
 
 When changing formats, remove the old cover. Iron Swan uses the first image it can load in the order shown above, trying `.jpg` before `.jpeg`. If you leave the cover out, the page starts with the title and byline.
 
-This automatic selection is in the [main ZIP](https://github.com/jkosem/IronSwan/archive/refs/heads/main.zip). If you’re using the original v1.5.1 download, replace the supplied WebP with another WebP or edit the image path in `index.html`.
+If you’re using the original v1.5.1 download, replace the supplied WebP with another WebP or edit the image path in `index.html`.
 
 ## Versions
 
-[Iron Swan v1.5.1](https://github.com/jkosem/IronSwan/releases/tag/v1.5.1) includes the full-width cover in the reading column and updated instructions for chapters and images. See the [changelog](CHANGELOG.md) for earlier milestones and [GitHub Releases](https://github.com/jkosem/IronSwan/releases) for published downloads.
+[Iron Swan v1.5.2](https://github.com/jkosem/IronSwan/releases/tag/v1.5.2) automatically selects a WebP, JPG, JPEG or PNG cover in either theme. See the [changelog](CHANGELOG.md) for earlier milestones and [GitHub Releases](https://github.com/jkosem/IronSwan/releases) for published downloads.
 
 ## Security and Markdown support
 
