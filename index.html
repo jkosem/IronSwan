@@ -17,7 +17,21 @@
 </head>
 <body>
     <div class="container">
-        <img src="images/cover-image.webp" alt="Book Cover" class="cover-image" width="1200" height="1500" fetchpriority="high" decoding="async">
+        <img hidden alt="" class="cover-image" width="1200" height="1500" fetchpriority="high" decoding="async">
+        <script>
+            (() => {
+                const cover = document.querySelector('.cover-image');
+                const formats = ['webp', 'jpg', 'jpeg', 'png'];
+                function tryNextCover() {
+                    const extension = formats.shift();
+                    if (extension) cover.src = 'images/cover-image.' + extension;
+                    else cover.remove();
+                }
+                cover.onload = () => { cover.hidden = false; };
+                cover.onerror = tryNextCover;
+                tryNextCover();
+            })();
+        </script>
         <div class="cover">
             <h1 id="book-title">Book Title</h1>
             <p id="book-author">by Author Name</p>

@@ -2,6 +2,10 @@
 
 On 19 December 2026 we published retrospective releases for [v1.0](https://github.com/jkosem/IronSwan/releases/tag/v1.0), [v1.1](https://github.com/jkosem/IronSwan/releases/tag/v1.1) and [v1.2](https://github.com/jkosem/IronSwan/releases/tag/v1.2) at their original commits. The dates below refer to the original milestones. [GitHub Releases](https://github.com/jkosem/IronSwan/releases) lists published downloads. See [Tags](https://github.com/jkosem/IronSwan/tags) for version references. The [roadmap](https://github.com/jkosem/IronSwan/blob/main/ROADMAP.md) describes future work. A merged PR is not automatically a published release.
 
+## Unreleased
+
+Authors can now use WebP, JPG, JPEG or PNG covers without editing HTML. Remove the sample WebP before switching formats. If no image loads, the title and byline appear on their own.
+
 ## v1.5.1 - A cover that fits the reading column
 
 The new 1200 x 1500 WebP cover fills the centred reading column in both themes and keeps its proportions. The Iron Swan theme displays the original colours without a contrast filter ([PR #18](https://github.com/jkosem/IronSwan/pull/18)).
