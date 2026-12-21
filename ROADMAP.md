@@ -1,42 +1,29 @@
-# IronSwan - product roadmap
+# Iron Swan roadmap
 
-Approved product direction, 26 November 2026. Future milestones are flexible; no release dates are committed.
+Iron Swan lets authors publish a book on their own website and gives readers a comfortable place to read it. Each book has its own copy of the template. Keep the files portable, the typography readable and the publishing steps short.
 
-## Vision
+## Available now | [v1.5.2](https://github.com/jkosem/IronSwan/releases/tag/v1.5.2)
 
-A simple, elegant, open-source way to create, design, read and independently publish books on the web. Readers need comfortable, uninterrupted reading; authors need uncomplicated publishing; designers need creative control. Each published book has its own copy of the template and its own website.
+Authors edit Markdown and `book.txt`, choose Iron Swan or Starter Theme, add a WebP, JPG, JPEG or PNG cover and upload the folder to a static host. Readers can share chapter links and resume at a saved paragraph in the same browser.
 
-## Principles
+See the [author guide](README.md) for instructions and the [changelog](CHANGELOG.md) for previous releases.
 
-User first; simplicity; elegance; independence; design-led development; performance; accessibility; testability; longevity. Preserve flat HTML, CSS, JavaScript and Markdown, no required build step, framework, database or runtime dependencies. Remove complexity rather than adding features for their own sake.
+## Proposed for v1.6 | Complete theme independence
 
-## Versions
+A designer should be able to give a book its own identity without editing the shared HTML or JavaScript. Keep visual choices in theme CSS and book-specific text and settings in `book.txt`. Authors should still be able to start with the supplied files and leave optional settings alone.
 
-| Version | User outcome | Scope and acceptance |
-| --- | --- | --- |
-| v1.0 | A working web book | Historical pre-November 2026 baseline, identified as v1 in the original README. Verified baseline [7a4a577](https://github.com/jkosem/IronSwan/commit/7a4a5775b6c09ba446e24a8bd9c7bdd1553d93ac), 20 October 2026, the base of PR #1. |
-| v1.1 | A reliable web book (reader) | November performance, reliability, Markdown, accessibility and regression work. Owner checklist complete in [PR #4](https://github.com/jkosem/IronSwan/pull/4). Merge [c23065a](https://github.com/jkosem/IronSwan/commit/c23065a0fd0d81942cef14b9cb9d911b432c1cf1) passed CI. |
-| v1.2 | An easy book to create (author) | Approved design in [PR #8](https://github.com/jkosem/IronSwan/pull/8): book.txt holds book details and ordered chapter titles, with prose in Markdown and a shared reading page. All seven owner checks passed and the PR merged on 26 November 2026. |
-| v1.3 | A better way to read (reader) | Published in [v1.3](https://github.com/jkosem/IronSwan/releases/tag/v1.3) with paragraph-level Continue reading. Research covered typography, spacing, navigation, progress, resuming and mobile reading. Compare old and new experiences through real reading sessions; add only proven beneficial interactions. |
-| v1.4 | A book with its own identity (designer) | Published 28 November 2026. The owner tested the theme, cover and reading experience in [PR #13](https://github.com/jkosem/IronSwan/pull/13). See the [v1.4 release](https://github.com/jkosem/IronSwan/releases/tag/v1.4). |
-| v1.5 | A book anyone can publish (author/publisher) | Published 28 November 2026. The owner downloaded the template, published a book and updated a chapter at the same address. See [PR #14](https://github.com/jkosem/IronSwan/pull/14), [PR #16](https://github.com/jkosem/IronSwan/pull/16) and the [v1.5 release](https://github.com/jkosem/IronSwan/releases/tag/v1.5). |
-| v2.0 | A mature web-book format | Proven with real books, approachable documentation, coherent design and maintainability. No features required solely to reach this milestone. |
+### How to tell when it works
 
-## Development and release process
+- Create a visually distinct book using only theme CSS, book settings, Markdown and assets. Check the cover, contents, chapter headings, body text, progress bar and navigation together.
+- Change the design of a multiword heading and a navigation arrow without touching the reader code. Verify that keyboard navigation and accessible labels still work.
+- Open an existing book without new settings. Check both supplied themes on a phone and desktop, including chapter links, saved positions and the layout with and without a cover.
 
-1. Identify the user problem and intended outcome.
-2. Design and specify the simplest viable solution before implementation.
-3. AI implements, reviews code and runs technical tests, preferably in one cohesive PR per release.
-4. AI provides a working browser preview and a change-specific user acceptance testing (UAT) checklist directly in the PR description using GitHub Markdown task boxes.
-5. The owner tests the experience, ticks completed items, records failures, and approves the release. AI addresses failures in the same PR wherever practical. Re-test changed behavior.
-6. Merge only with explicit owner approval and required passing checks; tag the release, update the changelog and record decisions in project memory.
+## Longer term | v2.0
 
-### Mandatory PR acceptance checklist
+Use published books to judge readiness. Can an author publish and correct a book unaided? Can a designer maintain its identity when updating the reader? Can a reader comfortably finish it on a phone? Let practical problems guide the work. There is no fixed release date.
 
-Every PR requiring owner review must explain the user problem, link to the working preview, and contain unchecked GitHub task boxes generated by AI from the actual changes. Each item states the action, where/device when relevant, and the expected visible behavior. Include relevant regression checks and before/after comparisons. Keep technical verification separate; the owner must not need to run a terminal or inspect source code. Do not pre-tick owner tests. Record failures or untested items and resolve them or obtain explicit owner acceptance of exceptions before merge. A green CI run is not a substitute for owner acceptance.
+## Review and release
 
-The owner is product owner, design director and final acceptance tester. AI handles technical implementation, review, testing and documentation. Measure releases by simplicity, usability, elegance, reliability and maintainability rather than feature or commit count.
+Agree on the user problem and the simplest design before implementation. Keep related changes in one pull request where practical. Provide a working preview and unchecked, change-specific tasks in the [PR template](.github/pull_request_template.md). Describe what to do and what should be visible. Keep automated results separate.
 
-## Repository documents
-
-README.md: public introduction and instructions, in the owner's informal voice, with superseded writing preserved in dated/versioned historical snapshots. ROADMAP.md: current product milestones. CHANGELOG.md: release outcomes, pending changes and release status. IronSwan-Project-Memory.md: constraints, decisions, technical history and context. Read roadmap and memory before each phase; check live repository state. Keep release history accurate, and do not restart completed work.
+The owner makes the final design and acceptance decisions. Resolve failures and retest, or record exceptions the owner explicitly accepts. Merge only with explicit approval and passing required checks. Verify the tag and published release before updating release status.
